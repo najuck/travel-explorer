@@ -1,0 +1,247 @@
+.hero {
+  width: 100%;
+  min-height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+
+  margin-bottom: -70px;
+}
+
+.overlay {
+  width: 100%;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0.45)
+  );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  padding: 70px 20px 60px;
+}
+
+/* ================= Badge ================= */
+
+.hero-tag {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+
+  padding: 10px 22px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+
+  margin-bottom: 20px;
+}
+
+/* ================= Heading ================= */
+
+.overlay h1 {
+  font-size: 78px;
+  font-weight: 800;
+  line-height: 1.1;
+
+  margin: 20px 0;
+
+  text-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+.overlay p {
+  max-width: 850px;
+
+  font-size: 24px;
+
+  line-height: 1.6;
+
+  color: rgba(255, 255, 255, 0.92);
+
+  margin-bottom: 40px;
+}
+
+/* ================= Buttons ================= */
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+
+  color: white;
+
+  border: none;
+
+  padding: 16px 34px;
+
+  border-radius: 40px;
+
+  font-size: 17px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+}
+
+.secondary-btn {
+  background: transparent;
+
+  color: white;
+
+  border: 2px solid white;
+
+  padding: 16px 34px;
+
+  border-radius: 40px;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background: white;
+
+  color: #2563eb;
+
+  transform: translateY(-4px);
+}
+
+/* ================= Search ================= */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 40px;
+}
+
+.search-box input {
+  width: 520px;
+
+  padding: 18px 25px;
+
+  border-radius: 40px;
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  background: rgba(255, 255, 255, 0.95);
+
+  outline: none;
+
+  font-size: 17px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  transform: scale(1.02);
+
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.25);
+}
+
+.search-box button {
+  padding: 18px 35px;
+
+  border: none;
+
+  border-radius: 40px;
+
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+
+  color: white;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.search-box button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+}
+
+/* ================= Animation ================= */
+
+@keyframes zoomHero {
+  from {
+    background-size: 100%;
+  }
+
+  to {
+    background-size: 110%;
+  }
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 900px) {
+
+  .overlay {
+    padding: 120px 20px 50px;
+  }
+
+  .overlay h1 {
+    font-size: 48px;
+  }
+
+  .overlay p {
+    font-size: 18px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+
+  .search-box {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .search-box input {
+    width: 90%;
+  }
+
+  .search-box button {
+    width: 90%;
+  }
+}
